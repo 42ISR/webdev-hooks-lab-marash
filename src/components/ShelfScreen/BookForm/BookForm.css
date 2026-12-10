@@ -1,0 +1,31 @@
+.add-book-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.input {
+  flex: 1;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  color: var(--paper);
+  padding: 11px 14px;
+  border-radius: var(--radius);
+  font-size: 13.5px;
+  font-family: inherit;
+}
+.input::placeholder { color: var(--muted-dim); }
+.input:focus { outline: none; border-color: var(--gold); }
+
+.btn {
+  background: var(--gold);
+  color: #1c1712;
+  border: none;
+  padding: 11px 18px;
+  border-radius: var(--radius);
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.btn:hover { filter: brightness(1.08); }
